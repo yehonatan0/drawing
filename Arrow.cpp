@@ -1,10 +1,13 @@
 #include "Arrow.h"
+#include <string>
+#include <iostream>
 
 Arrow::Arrow(const Point& a, const Point& b, const std::string& type, const std::string& name) : Shape(name, type)
 {
 	if (a.getX() == b.getX() && a.getY() == b.getY())
 	{
-		throw std::invalid_argument("Source and destination points cannot be the same.");
+		std::cerr << "Error: Source and destination points cannot be the same." << std::endl;
+		exit(1);
 	}
 	this->_source = a;
 	this->_destination = b;
