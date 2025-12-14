@@ -12,4 +12,23 @@ Shape::~Shape()
 {
 }
 
+std::string Shape::getType() const
+{
+	return this->_type;
+}
+
+std::string Shape::getName() const
+{
+	return this->_name;
+
+}
+
+
+
+
+
+
+
+
+
 

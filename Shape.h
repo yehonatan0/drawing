@@ -14,14 +14,14 @@ public:
 	~Shape();
 
 	// Getters
-	std::string getType();
-	std::string getName();
+	std::string getType() const;
+	std::string getName() const;
 
-	// Methods
-	double getArea();
-	double getPerimeter();
-	void move(Point other); // add the Point to all the points of shape
-	void printDetails();
+	virtual double getArea() const = 0;
+	virtual double getPerimeter() const = 0;
+
+	virtual void move(Point other) = 0;
+	virtual void printDetails() const = 0;
 
 	virtual void draw(const Canvas& canvas) = 0;
 	virtual void clearDraw(const Canvas& canvas) = 0;
