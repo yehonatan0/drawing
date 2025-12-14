@@ -9,7 +9,7 @@ public:
 	Point(const double& x,const double& y);
 
 	// Destructor
-	~Point();
+	virtual ~Point() = default;
 
 	// Operators
 	Point operator+(const Point& other) const;
@@ -20,7 +20,7 @@ public:
 	double getY() const;
 
 	// Methods
-	double distance(Point& other);
+	double distance(const Point& other) const;
 
 private:
 	double x;

@@ -10,7 +10,9 @@ Shape::Shape(const std::string& name, const std::string& type)
 
 Shape::~Shape()
 {
+
 }
+
 
 std::string Shape::getType() const
 {

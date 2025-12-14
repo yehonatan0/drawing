@@ -11,7 +11,7 @@ public:
 	Shape(const std::string& name,const std::string& type);
 
 	// Destructor
-	~Shape();
+	virtual ~Shape() = default;
 
 	// Getters
 	std::string getType() const;
