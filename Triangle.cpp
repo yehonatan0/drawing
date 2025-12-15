@@ -3,7 +3,19 @@
 
 Triangle::Triangle(const Point& a, const Point& b, const Point& c, const std::string& type, const std::string& name) : Polygon(type, name)
 {
+
+    double x1 = a.getX(), y1 = a.getY();
+    double x2 = b.getX(), y2 = b.getY();
+    double x3 = c.getX(), y3 = c.getY();
+
+    if ((x2 - x1) * (y3 - y1) == (y2 - y1) * (x3 - x1))
+    {
+        std::cerr << "Error: The given points are in a strghit line" << std::endl;
+        exit(1);
+    }
+
 	this->_points = { a, b, c };
+
 }
 
 void Triangle::draw(const Canvas& canvas)
